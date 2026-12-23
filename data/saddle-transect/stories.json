@@ -68,7 +68,8 @@
       "images/saddle-transect/18008182576/08AA9102-97B7-46F5-BD6B-1B748152B8D1.jpg",
       "images/saddle-transect/18008182576/A4B91DBF-9F02-433A-81A0-801B18508861.jpg"
     ],
-    "strava_url": "https://www.strava.com/activities/18008182576"
+    "strava_url": "https://www.strava.com/activities/18008182576",
+    "pct_dirt": 60
   },
   {
     "id": "14236937976",
@@ -93,6 +94,7 @@
       "images/saddle-transect/14236937976/B7D2E51F-6B93-422E-8E14-6E726828F116.jpg",
       "images/saddle-transect/14236937976/BE5BA1AE-35CF-46CB-B544-B0DF443E3498.jpg"
     ],
-    "strava_url": "https://www.strava.com/activities/14236937976"
+    "strava_url": "https://www.strava.com/activities/14236937976",
+    "pct_dirt": 40
   }
 ]
